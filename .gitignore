@@ -1,0 +1,26 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# large working inputs (not published)
+raw/
+models/
+work/preview/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# env / secrets
+.env
+.env.*
+!.env.example

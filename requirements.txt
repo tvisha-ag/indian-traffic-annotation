@@ -1,0 +1,6 @@
+# Needed to run check_annotations.py (the quality checker).
+pillow>=10
+
+# Needed only to rebuild the export with the AI-assisted pipeline (tools/).
+# onnxruntime>=1.17
+# numpy>=1.26

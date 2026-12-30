@@ -1,0 +1,122 @@
+{
+ "india_road_01": {
+  "faces": 43,
+  "plates": 6
+ },
+ "india_road_02": {
+  "faces": 0,
+  "plates": 2
+ },
+ "india_road_03": {
+  "faces": 9,
+  "plates": 3
+ },
+ "india_road_04": {
+  "faces": 1,
+  "plates": 0
+ },
+ "india_road_05": {
+  "faces": 4,
+  "plates": 1
+ },
+ "india_road_06": {
+  "faces": 0,
+  "plates": 0
+ },
+ "india_road_07": {
+  "faces": 6,
+  "plates": 2
+ },
+ "india_road_08": {
+  "faces": 1,
+  "plates": 0
+ },
+ "india_road_09": {
+  "faces": 5,
+  "plates": 2
+ },
+ "india_road_10": {
+  "faces": 0,
+  "plates": 3
+ },
+ "india_road_11": {
+  "faces": 5,
+  "plates": 1
+ },
+ "india_road_12": {
+  "faces": 0,
+  "plates": 1
+ },
+ "india_road_13": {
+  "faces": 2,
+  "plates": 0
+ },
+ "india_road_14": {
+  "faces": 3,
+  "plates": 2
+ },
+ "india_road_15": {
+  "faces": 1,
+  "plates": 0
+ },
+ "india_road_16": {
+  "faces": 10,
+  "plates": 1
+ },
+ "india_road_17": {
+  "faces": 3,
+  "plates": 1
+ },
+ "india_road_18": {
+  "faces": 11,
+  "plates": 0
+ },
+ "india_road_19": {
+  "faces": 1,
+  "plates": 1
+ },
+ "india_road_20": {
+  "faces": 0,
+  "plates": 3
+ },
+ "india_road_21": {
+  "faces": 0,
+  "plates": 6
+ },
+ "india_road_22": {
+  "faces": 2,
+  "plates": 3
+ },
+ "india_road_23": {
+  "faces": 0,
+  "plates": 1
+ },
+ "india_road_24": {
+  "faces": 3,
+  "plates": 3
+ },
+ "india_road_25": {
+  "faces": 0,
+  "plates": 1
+ },
+ "india_road_26": {
+  "faces": 0,
+  "plates": 0
+ },
+ "india_road_27": {
+  "faces": 0,
+  "plates": 0
+ },
+ "india_road_28": {
+  "faces": 0,
+  "plates": 0
+ },
+ "india_road_29": {
+  "faces": 0,
+  "plates": 0
+ },
+ "india_road_30": {
+  "faces": 0,
+  "plates": 0
+ }
+}

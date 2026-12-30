@@ -1,0 +1,456 @@
+{
+ "india_road_01": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   28
+  ],
+  "relabel": {
+   "3": "auto_rickshaw",
+   "14": "auto_rickshaw",
+   "15": "auto_rickshaw",
+   "17": "auto_rickshaw",
+   "22": "auto_rickshaw"
+  }
+ },
+ "india_road_02": {
+  "keep": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   8,
+   9,
+   12
+  ],
+  "relabel": {
+   "5": "auto_rickshaw"
+  },
+  "add": [
+   [
+    "traffic_sign",
+    0.567,
+    0.605,
+    0.592,
+    0.686
+   ]
+  ]
+ },
+ "india_road_03": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   11,
+   13,
+   14
+  ],
+  "relabel": {
+   "3": "auto_rickshaw",
+   "4": "auto_rickshaw",
+   "7": "auto_rickshaw",
+   "8": "auto_rickshaw",
+   "13": "auto_rickshaw"
+  },
+  "add": [
+   [
+    "traffic_sign",
+    0.359,
+    0.29,
+    0.565,
+    0.397
+   ]
+  ]
+ },
+ "india_road_04": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "india_road_05": {
+  "keep": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "add": [
+   [
+    "traffic_sign",
+    0.61,
+    0.205,
+    0.88,
+    0.33
+   ]
+  ]
+ },
+ "india_road_06": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "india_road_07": {
+  "keep": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "india_road_08": {
+  "keep": [
+   0,
+   1,
+   2
+  ]
+ },
+ "india_road_09": {
+  "keep": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "india_road_10": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "relabel": {
+   "3": "auto_rickshaw",
+   "4": "auto_rickshaw",
+   "5": "auto_rickshaw"
+  }
+ },
+ "india_road_11": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9
+  ],
+  "relabel": {
+   "8": "auto_rickshaw"
+  }
+ },
+ "india_road_12": {
+  "keep": [
+   0,
+   1,
+   2,
+   5,
+   6
+  ],
+  "relabel": {
+   "0": "auto_rickshaw",
+   "2": "auto_rickshaw",
+   "5": "auto_rickshaw",
+   "6": "auto_rickshaw"
+  }
+ },
+ "india_road_13": {
+  "keep": [
+   2
+  ],
+  "relabel": {
+   "2": "auto_rickshaw"
+  }
+ },
+ "india_road_14": {
+  "keep": [
+   0
+  ],
+  "relabel": {
+   "2": "auto_rickshaw"
+  }
+ },
+ "india_road_15": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "relabel": {
+   "0": "auto_rickshaw",
+   "1": "auto_rickshaw",
+   "3": "auto_rickshaw",
+   "4": "auto_rickshaw"
+  }
+ },
+ "india_road_16": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   7,
+   8,
+   9,
+   11,
+   13,
+   15
+  ],
+  "relabel": {
+   "7": "auto_rickshaw"
+  }
+ },
+ "india_road_17": {
+  "keep": [
+   0,
+   2,
+   3,
+   7
+  ]
+ },
+ "india_road_18": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   10,
+   11,
+   12,
+   13
+  ],
+  "add": [
+   [
+    "two_wheeler",
+    0.74,
+    0.615,
+    0.885,
+    0.9
+   ]
+  ]
+ },
+ "india_road_19": {
+  "keep": [
+   0
+  ]
+ },
+ "india_road_20": {
+  "keep": [
+   0
+  ],
+  "add": [
+   [
+    "bus",
+    0.63,
+    0.37,
+    0.8,
+    0.83
+   ]
+  ]
+ },
+ "india_road_21": {
+  "keep": [
+   0,
+   1
+  ],
+  "add": [
+   [
+    "pedestrian",
+    0.057,
+    0.575,
+    0.086,
+    0.65
+   ]
+  ]
+ },
+ "india_road_22": {
+  "keep": [
+   0,
+   1
+  ]
+ },
+ "india_road_23": {
+  "keep": [
+   0
+  ]
+ },
+ "india_road_24": {
+  "keep": [
+   0,
+   1,
+   2
+  ]
+ },
+ "india_road_25": {
+  "keep": [
+   0
+  ],
+  "add": [
+   [
+    "two_wheeler",
+    0.56,
+    0.728,
+    0.612,
+    0.865
+   ]
+  ]
+ },
+ "india_road_26": {
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   9
+  ],
+  "add": [
+   [
+    "traffic_sign",
+    0.168,
+    0.067,
+    0.336,
+    0.351
+   ]
+  ]
+ },
+ "india_road_27": {
+  "keep": [
+   0,
+   1,
+   2
+  ],
+  "add": [
+   [
+    "traffic_sign",
+    0.53,
+    0.115,
+    0.706,
+    0.497
+   ]
+  ]
+ },
+ "india_road_28": {
+  "keep": [],
+  "add": [
+   [
+    "traffic_sign",
+    0.202,
+    0.284,
+    0.252,
+    0.322
+   ],
+   [
+    "traffic_sign",
+    0.112,
+    0.325,
+    0.302,
+    0.458
+   ],
+   [
+    "traffic_sign",
+    0.11,
+    0.365,
+    0.165,
+    0.435
+   ],
+   [
+    "traffic_sign",
+    0.34,
+    0.345,
+    0.435,
+    0.47
+   ],
+   [
+    "traffic_sign",
+    0.655,
+    0.395,
+    0.722,
+    0.435
+   ]
+  ]
+ },
+ "india_road_29": {
+  "keep": [],
+  "add": [
+   [
+    "traffic_sign",
+    0.3,
+    0.213,
+    0.545,
+    0.588
+   ]
+  ]
+ },
+ "india_road_30": {
+  "keep": [
+   0
+  ],
+  "add": [
+   [
+    "traffic_sign",
+    0.56,
+    0.06,
+    0.985,
+    0.985
+   ]
+  ]
+ }
+}

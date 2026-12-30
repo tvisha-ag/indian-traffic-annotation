@@ -1,0 +1,256 @@
+{
+ "classes": [
+  "car",
+  "two_wheeler",
+  "auto_rickshaw",
+  "bus",
+  "truck",
+  "pedestrian",
+  "traffic_sign"
+ ],
+ "images": 30,
+ "label_files": 30,
+ "boxes": 170,
+ "class_counts": {
+  "car": 35,
+  "two_wheeler": 21,
+  "auto_rickshaw": 25,
+  "bus": 13,
+  "truck": 11,
+  "pedestrian": 53,
+  "traffic_sign": 12
+ },
+ "per_image": {
+  "india_road_01": {
+   "boxes": 26,
+   "classes": {
+    "car": 5,
+    "two_wheeler": 4,
+    "auto_rickshaw": 5,
+    "bus": 2,
+    "pedestrian": 10
+   }
+  },
+  "india_road_02": {
+   "boxes": 9,
+   "classes": {
+    "car": 4,
+    "two_wheeler": 1,
+    "auto_rickshaw": 1,
+    "pedestrian": 2,
+    "traffic_sign": 1
+   }
+  },
+  "india_road_03": {
+   "boxes": 13,
+   "classes": {
+    "car": 4,
+    "auto_rickshaw": 5,
+    "bus": 1,
+    "pedestrian": 2,
+    "traffic_sign": 1
+   }
+  },
+  "india_road_04": {
+   "boxes": 6,
+   "classes": {
+    "car": 3,
+    "bus": 1,
+    "pedestrian": 2
+   }
+  },
+  "india_road_05": {
+   "boxes": 5,
+   "classes": {
+    "car": 2,
+    "bus": 1,
+    "pedestrian": 1,
+    "traffic_sign": 1
+   }
+  },
+  "india_road_06": {
+   "boxes": 7,
+   "classes": {
+    "car": 5,
+    "bus": 1,
+    "pedestrian": 1
+   }
+  },
+  "india_road_07": {
+   "boxes": 4,
+   "classes": {
+    "car": 2,
+    "bus": 1,
+    "pedestrian": 1
+   }
+  },
+  "india_road_08": {
+   "boxes": 3,
+   "classes": {
+    "bus": 2,
+    "pedestrian": 1
+   }
+  },
+  "india_road_09": {
+   "boxes": 10,
+   "classes": {
+    "car": 1,
+    "bus": 1,
+    "pedestrian": 8
+   }
+  },
+  "india_road_10": {
+   "boxes": 6,
+   "classes": {
+    "car": 2,
+    "auto_rickshaw": 3,
+    "bus": 1
+   }
+  },
+  "india_road_11": {
+   "boxes": 8,
+   "classes": {
+    "two_wheeler": 5,
+    "auto_rickshaw": 1,
+    "pedestrian": 2
+   }
+  },
+  "india_road_12": {
+   "boxes": 5,
+   "classes": {
+    "auto_rickshaw": 4,
+    "bus": 1
+   }
+  },
+  "india_road_13": {
+   "boxes": 1,
+   "classes": {
+    "auto_rickshaw": 1
+   }
+  },
+  "india_road_14": {
+   "boxes": 1,
+   "classes": {
+    "pedestrian": 1
+   }
+  },
+  "india_road_15": {
+   "boxes": 6,
+   "classes": {
+    "auto_rickshaw": 4,
+    "truck": 1,
+    "pedestrian": 1
+   }
+  },
+  "india_road_16": {
+   "boxes": 11,
+   "classes": {
+    "car": 2,
+    "two_wheeler": 4,
+    "auto_rickshaw": 1,
+    "pedestrian": 4
+   }
+  },
+  "india_road_17": {
+   "boxes": 4,
+   "classes": {
+    "car": 1,
+    "two_wheeler": 1,
+    "pedestrian": 2
+   }
+  },
+  "india_road_18": {
+   "boxes": 12,
+   "classes": {
+    "two_wheeler": 3,
+    "pedestrian": 9
+   }
+  },
+  "india_road_19": {
+   "boxes": 1,
+   "classes": {
+    "two_wheeler": 1
+   }
+  },
+  "india_road_20": {
+   "boxes": 2,
+   "classes": {
+    "bus": 1,
+    "truck": 1
+   }
+  },
+  "india_road_21": {
+   "boxes": 3,
+   "classes": {
+    "car": 1,
+    "truck": 1,
+    "pedestrian": 1
+   }
+  },
+  "india_road_22": {
+   "boxes": 2,
+   "classes": {
+    "truck": 2
+   }
+  },
+  "india_road_23": {
+   "boxes": 1,
+   "classes": {
+    "truck": 1
+   }
+  },
+  "india_road_24": {
+   "boxes": 3,
+   "classes": {
+    "truck": 3
+   }
+  },
+  "india_road_25": {
+   "boxes": 2,
+   "classes": {
+    "two_wheeler": 1,
+    "truck": 1
+   }
+  },
+  "india_road_26": {
+   "boxes": 7,
+   "classes": {
+    "car": 2,
+    "pedestrian": 4,
+    "traffic_sign": 1
+   }
+  },
+  "india_road_27": {
+   "boxes": 4,
+   "classes": {
+    "car": 1,
+    "truck": 1,
+    "pedestrian": 1,
+    "traffic_sign": 1
+   }
+  },
+  "india_road_28": {
+   "boxes": 5,
+   "classes": {
+    "traffic_sign": 5
+   }
+  },
+  "india_road_29": {
+   "boxes": 1,
+   "classes": {
+    "traffic_sign": 1
+   }
+  },
+  "india_road_30": {
+   "boxes": 2,
+   "classes": {
+    "two_wheeler": 1,
+    "traffic_sign": 1
+   }
+  }
+ },
+ "errors": [],
+ "warnings": [],
+ "infos": [],
+ "checked_images": 30
+}

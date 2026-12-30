@@ -1,0 +1,15 @@
+# Indian Road Annotation Set - YOLO export
+path: ./data
+train: images
+val: images
+nc: 7
+names:
+  0: car
+  1: two_wheeler
+  2: auto_rickshaw
+  3: bus
+  4: truck
+  5: pedestrian
+  6: traffic_sign
+# NOTE: all images are in train (no held-out split); val repeats train so
+# `yolo val` runs out of the box on this small set.
